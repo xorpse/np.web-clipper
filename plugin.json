@@ -1,0 +1,20 @@
+{
+	"plugin.id": "np.web-clipper",
+	"plugin.name": "Web Clipper",
+	"plugin.description": "Receives clipped web content from the Obsidian Web Clipper browser extension via clipboard",
+	"plugin.author": "",
+	"plugin.version": "0.1.0",
+	"plugin.script": "script.js",
+	"plugin.commands": [
+		{
+			"name": "Clip from clipboard",
+			"description": "Create or modify a note from clipboard content",
+			"jsFunction": "clipFromClipboard",
+			"arguments": [
+				"behavior (create|append|prepend|overwrite|append-daily|prepend-daily)",
+				"noteTitle (note name, empty for daily notes)",
+				"folder (target folder, empty for default)"
+			]
+		}
+	]
+}
